@@ -1,9 +1,9 @@
 {
   "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
   "title": "Chess AI",
-  "description": "Play chess against a computer with four difficulty levels, challenge a friend on the same screen, or watch two bots battle on a wooden board, free in your browser.",
-  "about": "Chess AI is a relaxed, good-looking chess board with a wooden frame and smooth sliding pieces. Tap or drag a piece and every legal square lights up, while tiny icons on each tile show which of your pieces can reach it, so threats and captures are easy to spot at a glance.\n\nThe rules are complete: moves that would leave your king in check are blocked, castling, en passant and promotion (to a queen, rook, bishop or knight) all work, and the game recognises checkmate, stalemate, threefold repetition, the fifty-move rule and insufficient material. The computer opponent can play random moves, as in the original version, or think for real at Easy, Medium and Hard, and it does its thinking in the background so the board never freezes.\n\nPlay White or Black against the computer, hand the device to a friend for a two-player game, or sit back and watch a bot-versus-bot game at up to 20 moves per second. Undo takes back your last move, and your game and options are saved automatically, so you can close the page and carry on later.",
-  "howToPlay": "Choose who you play in the options (White, Black, 2 players or Watch) and the computer's strength. To move, tap one of your pieces and then tap a highlighted square, or simply drag the piece there. Dots mark free squares and red rings mark captures. When a pawn reaches the last rank, pick the piece it becomes. Checkmate the enemy king to win; the game also ends in a draw by stalemate, repetition, the fifty-move rule or insufficient material.",
+  "description": "Play full-rules chess against the computer on Easy, Normal or Hard, challenge a friend on the same screen, or play online with a code — free in your browser.",
+  "about": "Chess AI is a clean, friendly chess board with the complete rules of the game: castling, en passant and promotion to queen, rook, bishop or knight all work, moves that would leave your king in check are refused, and the game recognises checkmate, stalemate, threefold repetition, the fifty-move rule and insufficient material.\n\nTap a piece and every legal square lights up — dots for moves, red rings for captures — or simply drag the piece where you want it. The move list, captured pieces and material score are always in view, and you can undo, flip the board, offer a draw or resign at any time. Your unfinished game against the computer or a friend is saved automatically, so you can close the page and continue later.\n\nPlay White or Black against the computer on Easy, Normal or Hard, share the device with a friend in 2 players mode, or play online: create a match and share the code, join with a friend's code, or take a quick match. It is turn-based, so a slower connection never costs you a move.",
+  "howToPlay": "Choose vs Computer (pick a level and your colour), 2 players on this device, or Online. Tap or click one of your pieces, then tap a highlighted square — or drag the piece there. Dots mark moves and red rings mark captures. When a pawn reaches the last rank, choose what it promotes to. Checkmate the enemy king to win; the game is drawn by stalemate, repetition, the fifty-move rule, insufficient material or agreement.",
   "controls": [
     {
       "input": "Tap / Click piece, then square",
@@ -14,31 +14,31 @@
       "action": "Move a piece by dragging it to a highlighted square"
     },
     {
+      "input": "Arrow keys + Enter",
+      "action": "Move the square cursor and select or move"
+    },
+    {
       "input": "Undo button / U",
-      "action": "Take back your last move"
+      "action": "Take back the last move (a full round vs the computer)"
     },
     {
-      "input": "Flip button / F",
-      "action": "Turn the board around (point of view)"
+      "input": "Flip board button / F",
+      "action": "Turn the board around"
     },
     {
-      "input": "New game button",
-      "action": "Start again (tap twice during a game)"
+      "input": "Offer draw / Resign",
+      "action": "Propose a draw or give up the game"
     },
     {
-      "input": "You play / Computer / Speed",
-      "action": "Pick your side, the AI level and its moves per second"
-    },
-    {
-      "input": "Esc",
-      "action": "Cancel the current selection"
+      "input": "Esc / P",
+      "action": "Pause"
     }
   ],
   "tips": [
-    "Watch the small piece icons on each square: they show which of your pieces can move there, and red icons mark the captures available.",
-    "Start on Random or Easy to learn the moves, then move up to Medium and Hard when you start winning.",
-    "Choose 2 players to play a friend on the same screen, taking turns with the pieces.",
-    "Pick Watch and a speed of 20 to see a whole computer game play out in seconds."
+    "Easy blunders now and then, so it is perfect for learning; Hard looks several moves ahead and punishes loose pieces.",
+    "Play Black against the computer when White starts feeling too comfortable.",
+    "Dots are quiet moves and red rings are captures — check the rings before you let go of a piece.",
+    "A draw offer is accepted when the computer is not winning, so offer one when you are worse but solid."
   ],
   "faq": [
     {
@@ -46,16 +46,20 @@
       "answer": "Yes. It is completely free and runs in your browser with no download or sign-up."
     },
     {
-      "question": "Can I play on a phone or tablet?",
-      "answer": "Yes. Tap a piece and then a highlighted square, or drag it. The board fills the screen in both portrait and landscape, and the options move to a pop-up panel on small screens."
+      "question": "Can I play Chess AI online against a friend?",
+      "answer": "Yes. Choose Online, create a match and share the six-character code with your friend, join with their code, or pick a quick match. Colours swap for the rematch, and because chess is turn-based a slower connection does not matter."
     },
     {
-      "question": "How strong is the computer opponent?",
-      "answer": "You choose: Random plays any legal move, Easy makes beginner mistakes, Medium plays solid tactical chess and Hard looks several moves ahead. None of them is a grandmaster, so it is great for practice and casual games."
+      "question": "Can two people play on the same device?",
+      "answer": "Yes. In 2 players mode White and Black take turns on the same screen, passing the device between moves."
+    },
+    {
+      "question": "Does it work on phones and tablets?",
+      "answer": "Yes. Tap a piece and then a highlighted square, or drag it with your finger. The board fits portrait and landscape screens."
     },
     {
       "question": "Is my game saved?",
-      "answer": "Yes. The current game and your options are stored in your browser, so you can close the page and continue later."
+      "answer": "Yes. An unfinished game against the computer or a friend on this device is saved in your browser, and the start screen offers to continue it."
     }
   ],
   "category": "Board",
@@ -64,7 +68,8 @@
     "board game",
     "strategy",
     "two player",
-    "computer opponent"
+    "computer opponent",
+    "multiplayer"
   ],
   "author": "PewPlay",
   "playMode": "Both",
@@ -75,7 +80,5 @@
     "screenshots/2.png",
     "screenshots/3.png"
   ],
-  "exclude": [
-    "script.js"
-  ]
+  "draft": false
 }
