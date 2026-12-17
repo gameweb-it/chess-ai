@@ -847,6 +847,8 @@
     $('ov-primary').textContent = primary;
     $('ov-secondary').textContent = secondary;
     primaryFn = pf; secondaryFn = sf; panelKind = kind || '';
+    /* pp-sec-dup: niente secondo pulsante uguale al primo */
+    document.getElementById('ov-secondary').style.display = (!secondary || secondary === primary) ? 'none' : '';
     overlayEl.classList.remove('hidden');
     panelOpen = true;
     $('ov-primary').focus();
