@@ -1,9 +1,10 @@
 {
   "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
   "title": "Chess AI",
-  "description": "Play full-rules chess on a green and ivory club board against the computer on Easy, Normal or Hard, challenge a friend on the same screen, or play online with a code — free in your browser.",
-  "about": "Chess AI is a quiet chess-club board in green and ivory with the complete rules of the game: castling, en passant and promotion to queen, rook, bishop or knight all work, moves that would leave your king in check are refused, and the game recognises checkmate, stalemate, threefold repetition, the fifty-move rule and insufficient material.\n\nTap a piece and every legal square lights up — dots for moves, red rings for captures — or simply drag the piece where you want it. The scoreboard at the top centre shows the material score and whose move it is, the score sheet beside the board lists every move, and captured pieces sit in the rows above and below the board. You can undo, flip the board, offer a draw or resign at any time, and the red button at the top right switches fullscreen on and off from inside the game, in the menu too. Your unfinished game against the computer or a friend is saved automatically, so you can close the page and continue later.\n\nPlay White or Black against the computer on Easy, Normal or Hard, share the device with a friend in 2 players mode, or play online: create a match and share the code, join with a friend's code, or take a quick match. Online, a small ping readout sits at the bottom left; chess is turn-based, so a slower connection never costs you a move.",
-  "howToPlay": "Choose vs Computer (pick a level and your colour), 2 players on this device, or Online. Tap or click one of your pieces, then tap a highlighted square — or drag the piece there. Dots mark moves and red rings mark captures. When a pawn reaches the last rank, choose what it promotes to. Checkmate the enemy king to win; the game is drawn by stalemate, repetition, the fifty-move rule, insufficient material or agreement. The scoreboard at the top centre shows the material score and whose move it is.",
+  "seoTitle": "Chess AI: Play Chess vs Computer or 2 Player",
+  "description": "Chess AI is a free online chess game with full rules: play the computer on three levels, a friend on one screen or a rival with a code.",
+  "about": "Chess AI is a quiet chess-club board in green and ivory with the complete rules of the game: castling, en passant and promotion to queen, rook, bishop or knight all work, moves that would leave your king in check are refused, and the game recognises checkmate, stalemate, threefold repetition, the fifty-move rule and insufficient material.\n\nTap a piece and every legal square lights up — dots for moves, red rings for captures — or simply drag the piece where you want it. The scoreboard at the top centre shows the material score and whose move it is, the score sheet beside the board lists every move, and captured pieces sit in the rows above and below the board. You can undo, flip the board, offer a draw or resign at any time. Your unfinished game against the computer or a friend is saved automatically, so you can close the page and continue later.\n\nPlay White or Black against the computer on Easy, Normal or Hard, share the device with a friend in 2 players mode, or play online: create a match and share the code, join with a friend's code, or take a quick match. Chess is turn-based, so a slower connection never costs you a move.",
+  "howToPlay": "Chess AI is a full game of chess in which you win by checkmating the enemy king. Choose vs Computer and pick a level and colour, play 2 players on one device, or go Online. Tap a piece and then a highlighted square, or drag it there. Dots mark moves and red rings mark captures. Castling, en passant and promotion to queen, rook, bishop or knight all work, and moves that leave your king in check are refused.\n\nThe game is drawn by stalemate, threefold repetition, the fifty-move rule, insufficient material or agreement. You can undo, flip the board, offer a draw or resign at any time. The scoreboard shows the material balance and whose move it is. Unfinished games against the computer or a friend on this device are saved.",
   "controls": [
     {
       "input": "Tap / Click piece, then square",
@@ -43,18 +44,20 @@
     "Play Black against the computer when White starts feeling too comfortable.",
     "Dots are quiet moves and red rings are captures — check the rings before you let go of a piece.",
     "A draw offer is accepted when the computer is not winning, so offer one when you are worse but solid.",
-    "The scoreboard counts material in pawns: +2 means that side is two pawns' worth of pieces ahead.",
-    "Online, the small ping at the bottom left shows how fast your connection is.",
-    "On a phone, tap the red button top right for fullscreen; tap it again to come back out."
+    "The scoreboard counts material in pawns: +2 means that side is two pawns' worth of pieces ahead."
   ],
   "faq": [
+    {
+      "question": "Can you play Chess AI against the computer?",
+      "answer": "Yes. Play White or Black against the computer on Easy, Normal or Hard. Easy sometimes blunders, which suits beginners, while Hard looks several moves ahead and punishes undefended pieces."
+    },
     {
       "question": "Is Chess AI free to play?",
       "answer": "Yes. It is completely free and runs in your browser with no download or sign-up."
     },
     {
       "question": "Can I play Chess AI online against a friend?",
-      "answer": "Yes. Choose Online, create a match and share the code with your friend, join with their code, or pick a quick match. Colours swap for the rematch, a small ping readout at the bottom left shows your connection speed, and because chess is turn-based a slower connection does not matter."
+      "answer": "Yes. Choose Online, create a match and share the code with your friend, join with their code, or pick a quick match. Colours swap for the rematch, and because chess is turn-based a slower connection does not matter."
     },
     {
       "question": "Can two people play on the same device?",
@@ -62,7 +65,7 @@
     },
     {
       "question": "Does it work on phones and tablets?",
-      "answer": "Yes. Tap a piece and then a highlighted square, or drag it with your finger — no extra buttons. The board, scoreboard and move list fit portrait and landscape screens, and the red button at the top right gives you fullscreen."
+      "answer": "Yes. Tap a piece and then a highlighted square, or drag it with your finger, with no extra buttons. The board, scoreboard and move list fit portrait and landscape screens."
     },
     {
       "question": "Is my game saved?",
